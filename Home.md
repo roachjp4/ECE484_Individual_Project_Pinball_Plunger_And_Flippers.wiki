@@ -30,4 +30,4 @@ Total: 16 hours
 |   Power Supply        |   1   |    $22.99   |
 |   Car Door Actuator   |   6   |    $25.98   |
 
-### Total: $186.77
+### Total: $86.83
